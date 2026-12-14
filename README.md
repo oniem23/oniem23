@@ -7,7 +7,7 @@
 **Technical Project Manager · Web Delivery & Integrations · AI Products & Automation**
 
 <a href="https://www.linkedin.com/in/oleksandrnie/"><img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;
-<a href="https://t.me/oniemchenko"><img src="https://telegram.org/img/t_logo.svg" width="40" height="40" alt="Telegram" /></a>&nbsp;&nbsp;
+<a href="https://t.me/oniem23"><img src="https://telegram.org/img/t_logo.svg" width="40" height="40" alt="Telegram" /></a>&nbsp;&nbsp;
 <a href="mailto:niemchenkooleksandr@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="40" height="40" alt="Email" /></a>
 
 </div>
@@ -37,13 +37,13 @@ oleksandr = {
 
 ## Что я создаю
 
-**[Local Cortex](https://github.com/Oleksandrnie/Local-Cortex):** Локальное AI-приложение для работы с LLM, RAG, ASR, TTS, OCR и Vision.  
+**[Local Cortex](https://github.com/oniem23/Local-Cortex):** Локальное AI-приложение для работы с LLM, RAG, ASR, TTS, OCR и Vision.  
 <sub>Python · FastAPI · SQLite · HTML/CSS/JavaScript · Ollama · whisper.cpp / faster-whisper · Piper · Tesseract</sub>
 
-**[CareerFlow](https://github.com/Oleksandrnie/CareerFlow):** Управление поиском работы, анализ вакансий, версионирование CV и интеграция Codex CLI.  
+**[CareerFlow](https://github.com/oniem23/CareerFlow):** Управление поиском работы, анализ вакансий, версионирование CV и интеграция Codex CLI.  
 <sub>Python · FastAPI · SQLite · vanilla JavaScript · HTML/CSS · Codex CLI</sub>
 
-**[AudioController](https://github.com/Oleksandrnie/AudioController):** Управление громкостью отдельных приложений и аудиоустройствами macOS.  
+**[AudioController](https://github.com/oniem23/AudioController):** Управление громкостью отдельных приложений и аудиоустройствами macOS.  
 <sub>Swift · SwiftUI · AppKit · Core Audio</sub>
 
 **Book Parser:** CLI и iOS-приложение для поиска, загрузки и организации книг.  
@@ -61,7 +61,7 @@ skills = {
 }
 ```
 
-Пишу скиллы для Codex и постепенно публикую их на GitHub. Например, [project-progress-workflow](https://github.com/Oleksandrnie/project-progress-workflow) помогает разбить работу в Git-репозитории на этапы, сохранить прогресс и проверить результат.
+Пишу скиллы для Codex и постепенно публикую их на GitHub. Например, [project-progress-workflow](https://github.com/oniem23/project-progress-workflow) помогает разбить работу в Git-репозитории на этапы, сохранить прогресс и проверить результат.
 
 Также пишу правила и скрипты для AI-инструментов, веду личную базу знаний и автоматизирую задачи и процессы.
 

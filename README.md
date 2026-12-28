@@ -43,6 +43,9 @@ oleksandr = {
 **[CareerFlow](https://github.com/oniem23/CareerFlow):** Управление поиском работы, анализ вакансий, версионирование CV и интеграция Codex CLI.  
 <sub>Python · FastAPI · SQLite · vanilla JavaScript · HTML/CSS · Codex CLI</sub>
 
+**[MailHub MCP](https://github.com/oniem23/MailHub-MCP):** MCP-сервер для работы AI-агентов с несколькими почтовыми аккаунтами напрямую через IMAP и SMTP, без сторонних посредников и отдельного хранения писем.  
+<sub>TypeScript · Node.js · MCP · IMAP · SMTP · Docker</sub>
+
 **[AudioController](https://github.com/oniem23/AudioController):** Управление громкостью отдельных приложений и аудиоустройствами macOS.  
 <sub>Swift · SwiftUI · AppKit · Core Audio</sub>
 
